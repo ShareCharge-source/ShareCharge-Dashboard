@@ -7,7 +7,7 @@ import type {
 import Cookies from "js-cookie";
 import { logout, setCredentials } from "@/store/slices/userSlice/userSlice";
 
-const rawBase = "http://178.105.142.253:5000"
+const rawBase = "http://178.105.142.253:5000/api/v1"
 
 export const baseUrl = rawBase.replace(/\/$/, "") || undefined;
 
